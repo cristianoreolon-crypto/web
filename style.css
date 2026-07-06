@@ -1,0 +1,107 @@
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background-color: #f0f2f5;
+    margin: 0;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+/* Painel do Modo Ético */
+.painel-controle {
+    background: white;
+    padding: 12px 20px;
+    border-radius: 30px;
+    margin-bottom: 20px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+    font-size: 14px;
+    color: #444;
+}
+
+/* Feed e Cards */
+.feed {
+    width: 100%;
+    max-width: 500px;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.card {
+    background: white;
+    border-radius: 16px;
+    padding: 20px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+    transition: transform 0.2s;
+}
+
+.card:hover {
+    transform: translateY(-2px);
+}
+
+.card-header {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 12px;
+}
+
+.avatar {
+    border-radius: 50%;
+}
+
+.card-header h4 { margin: 0; color: #1c1e21; }
+.card-header small { color: #65676b; }
+.card-conteudo { color: #050505; line-height: 1.5; margin-bottom: 16px; }
+
+/* Botão de Curtir Premium */
+.btn-curtir {
+    background-color: #f0f2f5;
+    color: #65676b;
+    border: none;
+    padding: 10px 24px;
+    font-size: 15px;
+    font-weight: 600;
+    border-radius: 25px;
+    cursor: pointer;
+    transition: all 0.2s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.btn-curtir .icone {
+    transition: transform 0.2s;
+}
+
+/* Estado de Ativado (Curtido) */
+.btn-curtir.curtido {
+    background-color: #ffeef0;
+    color: #e81c4f;
+}
+
+.btn-curtir.curtido .icone {
+    transform: scale(1.3);
+}
+
+.btn-curtir:active {
+    transform: scale(0.95);
+}
+
+/* Classe aplicada via JS para o Modo Ético do exercício anterior */
+.esconder-numero .contador {
+    display: none;
+}
+
+/* Estilização do Interruptor (Switch) */
+.switch { position: relative; display: inline-block; width: 44px; height: 24px; }
+.switch input { opacity: 0; width: 0; height: 0; }
+.slider { position: absolute; cursor: pointer; top: 0; left: 0; right: 0; bottom: 0; background-color: #ccc; border-radius: 24px; transition: .3s; }
+.slider:before { position: absolute; content: ""; height: 16px; width: 16px; left: 4px; bottom: 4px; background-color: white; border-radius: 50%; transition: .3s; }
+input:checked + .slider { background-color: #1877f2; }
+input:checked + .slider:before { transform: translateX(20px); }
+

@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Super Rede Social da Turma</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Painel de Controle de Bem-estar -->
+    <div class="painel-controle">
+        <label class="switch">
+            <input type="checkbox" id="modo-etico">
+            <span class="slider"></span>
+        </label>
+        <span>Esconder contadores (Modo Bem-estar) 🛡️</span>
+    </div>
+
+    <!-- Feed de Postagens -->
+    <div class="feed">
+        
+        <!-- Post 1 -->
+        <div class="card" data-post-id="post_1">
+            <div class="card-header">
+                <img src="https://picsum.photos" alt="Avatar" class="avatar">
+                <div>
+                    <h4>Lucas Silva</h4>
+                    <small>Há 10 minutos</small>
+                </div>
+            </div>
+            <p class="card-conteudo">Galera! Acabei de programar a lógica de curtidas perfeita com HTML, CSS e JS! 🚀</p>
+            <button class="btn-curtir">
+                <span class="icone">💖</span>
+                <span class="contador">12</span> curtidas
+            </button>
+        </div>
+
+        <!-- Post 2 -->
+        <div class="card" data-post-id="post_2">
+            <div class="card-header">
+                <img src="https://picsum.photos" alt="Avatar" class="avatar">
+                <div>
+                    <h4>Mariana Costa</h4>
+                    <small>Há 2 horas</small>
+                </div>
+            </div>
+            <p class="card-conteudo">Lembrete do dia: Programação é prática. Errar o sinal de igual faz parte do aprendizado! 💡</p>
+            <button class="btn-curtir">
+                <span class="icone">💖</span>
+                <span class="contador">45</span> curtidas
+            </button>
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
